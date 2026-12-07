@@ -114,14 +114,14 @@ Questions? Come and talk to us at the IT booth.
         "from the math behind a single pixel to full animated scenes.",
       projects: [
         {
-          title: "MARAYA",
+          title: "Video 1",
           students: [],
           description: "",
           type: "video",
           url: "https://drive.google.com/file/d/14uM82qdKSrlRP0shQ1qnW8B9mFnGPmQQ/view",
         },
         {
-          title: "Video 1",
+          title: "Video 2",
           students: [],
           description: "",
           type: "video",
@@ -138,7 +138,7 @@ Questions? Come and talk to us at the IT booth.
         "prototyping and usability testing with real users.",
       projects: [
         {
-          title: "Thrive – Prototype",
+          title: "Thrive",
           students: [],
           description: "An interactive prototype designed in Figma. Click through it yourself!",
           type: "figma",
