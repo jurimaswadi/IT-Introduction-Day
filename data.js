@@ -135,6 +135,7 @@ COURSES ON THIS DESKTOP
   📁 Computer Graphics
   📁 HCI (Human Computer Interaction)
   📁 Cyber Security
+  📁 Computer Organization and Architecture
 
 Questions? Come and talk to us at the IT booth.
 
@@ -265,6 +266,23 @@ Questions? Come and talk to us at the IT booth.
           description: "",
           type: "pdf",
           url: "https://drive.google.com/file/d/1dXDYIFAMU_-MqSX7Kv8EdeJPSJPx-rQe/view",
+        },
+      ],
+    },
+    {
+      id: "computer-organization",
+      name: "Computer Organization and Architecture",
+      emoji: "⚙️",
+      description:
+        "How computers work at the hardware level: how the CPU runs instructions, how memory " +
+        "stores data, and how digital circuits are built from simple logic gates.",
+      projects: [
+        {
+          title: "Clock Circuit",
+          students: [],
+          description: "",
+          type: "video",
+          url: "https://drive.google.com/file/d/1iVxiHr8wxEx1bY4M7wgRVgPNPuMz569R/view",
         },
       ],
     },
