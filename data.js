@@ -22,7 +22,7 @@ window.SITE_DATA = {
   site: {
     major: "IT Major",
     event: "Majors Introduction Day",
-    university: "Your University",
+    university: "KAU",
     /* The "Browse all files" desktop shortcut opens this Drive folder in a new tab. */
     allFilesUrl: "https://drive.google.com/drive/folders/1Y1bIVf-B3lGJH5oxlCijG60cb5x_qS0Z",
     shutdownTitle: "See you next semester!",
@@ -144,6 +144,13 @@ Questions? Come and talk to us at the IT booth.
           type: "figma",
           url: "https://www.figma.com/proto/GCaGiQ8VyXfVlF3AwVs6Xq/Thrive-%E2%80%93-Prototype?node-id=6-2&starting-point-node-id=6%3A2",
         },
+        {
+          title: "Carbon Tracker",
+          students: [],
+          description: "An interactive prototype designed in Figma. Click through it yourself!",
+          type: "figma",
+          url: "https://www.figma.com/proto/feJ58SVPaHh1kJEKUuR9dI/Carbon-Tracker-%E2%80%93-Low-Fi-Prototype-and-High--Fidelity?node-id=36-21&p=f&scaling=scale-down&content-scaling=fixed&page-id=36%3A20&starting-point-node-id=36%3A21&show-proto-sidebar=1",
+        },
       ],
     },
     {
@@ -158,11 +165,11 @@ Questions? Come and talk to us at the IT booth.
           title: "Attack Vector",
           students: [],
           description: "",
-          type: "pdf",
-          url: "https://drive.google.com/file/d/1S5WNxjFWM3tP2ZiJx6uf_epwP0NY4U1H/view",
+          type: "link",
+          url: "https://attackvector.pages.dev/",
         },
         {
-          title: "Group 5 Presentation",
+          title: "Real or Reel?",
           students: [],
           description: "",
           type: "pdf",
