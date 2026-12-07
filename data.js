@@ -27,6 +27,90 @@ window.SITE_DATA = {
     allFilesUrl: "https://drive.google.com/drive/folders/1Y1bIVf-B3lGJH5oxlCijG60cb5x_qS0Z",
     shutdownTitle: "See you next semester!",
     shutdownSubtitle: "Thanks for visiting the IT Major. Come say hi at our booth ✿",
+
+    /* Study plan shown in the "About the IT Major" window, one collapsible row per level.
+       Copied from IT_Plan.pdf ("Program Degree Plan"). The PDF starts at the fourth
+       semester. code "" = the PDF lists no code (shown as a dash). */
+    studyPlan: [
+      {
+        level: "Level 4",
+        courses: [
+          { code: "ISLS 201", name: "Islamic Culture (2)", credits: 2 },
+          { code: "ARAB 101", name: "Arabic Language (1)", credits: 3 },
+          { code: "CPCS-203", name: "Programming (II)", credits: 3 },
+          { code: "CPCS-222", name: "Discrete Structures (I)", credits: 3 },
+          { code: "CPIT-220", name: "Principles of Information Systems", credits: 3 },
+        ],
+      },
+      {
+        level: "Level 5",
+        courses: [
+          { code: "ISLS 301", name: "Islamic Culture (3)", credits: 2 },
+          { code: "ARAB 201", name: "Arabic Language (2)", credits: 3 },
+          { code: "CPCS-204", name: "Data Structures (1)", credits: 3 },
+          { code: "CPIT-210", name: "Computer Architecture & Organization", credits: 3 },
+          { code: "", name: "College Free (I)*", credits: 3 },
+        ],
+      },
+      {
+        level: "Level 6",
+        courses: [
+          { code: "CPIT-240", name: "Database 1", credits: 3 },
+          { code: "CPIT-250", name: "System Analysis & Design", credits: 3 },
+          { code: "CPIT-260", name: "Operating Systems", credits: 3 },
+          { code: "CPIT-285", name: "Computer Graphics", credits: 3 },
+          { code: "", name: "College Free (II)*", credits: 3 },
+        ],
+      },
+      {
+        level: "Level 7",
+        courses: [
+          { code: "CPIT-251", name: "Software Engineering (1)", credits: 3 },
+          { code: "CPIT-280", name: "Human-Computer Interaction", credits: 3 },
+          { code: "CPIT-370", name: "Computer Networks", credits: 3 },
+          { code: "CPIT-380", name: "Multimedia Technologies", credits: 3 },
+          { code: "ISLS-401", name: "Islamic Culture (4)", credits: 2 },
+          { code: "CPIS-393", name: "Workplace Skills for Technology Specialists", credits: 3 },
+        ],
+      },
+      {
+        level: "Level 8",
+        courses: [
+          { code: "CPIS-334", name: "Introduction to software project management", credits: 2 },
+          { code: "CPIT-252", name: "Software Design Patterns", credits: 3 },
+          { code: "CPIT-305", name: "Advanced Programming", credits: 3 },
+          { code: "CPIT-330", name: "IT issues and management", credits: 3 },
+          { code: "CPIT-425", name: "Information Security", credits: 3 },
+        ],
+      },
+      {
+        level: "Summer Semester",
+        courses: [
+          { code: "CPIT-323", name: "Summer (Workplace) Training (I)", credits: 0 },
+        ],
+      },
+      {
+        level: "Level 9",
+        courses: [
+          { code: "CPIT-345", name: "Database Administration", credits: 3 },
+          { code: "CPIT-405", name: "Internet Applications", credits: 3 },
+          { code: "CPIT-498", name: "Senior Project 1", credits: 1 },
+          { code: "CPIT-470", name: "Networks Administration", credits: 3 },
+          { code: "", name: "Free course (III)", credits: 3 },
+          { code: "", name: "Elective Course (I)", credits: 3 },
+        ],
+      },
+      {
+        level: "Level 10",
+        courses: [
+          { code: "CPIS-428", name: "Professional Computing Issues", credits: 2 },
+          { code: "CPIT-435", name: "Needs Assessments and Technology Evaluation", credits: 2 },
+          { code: "CPIT-499", name: "Senior Project 2", credits: 3 },
+          { code: "", name: "Elective Course (II)", credits: 3 },
+          { code: "", name: "Elective Course (III)", credits: 3 },
+        ],
+      },
+    ],
   },
 
   /* Text shown in the Welcome.txt window that opens on start. */

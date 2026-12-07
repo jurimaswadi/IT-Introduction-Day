@@ -502,6 +502,30 @@ body.dragging iframe { pointer-events: none; }
 .specs { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: 0; font-size: 0.9rem; }
 .specs dt { color: var(--ink-soft); }
 .specs dd { margin: 0; font-weight: 600; }
+/* Study plan: collapsible levels */
+.plan { display: grid; gap: 6px; }
+.plan-level {
+  border: 1px solid var(--line); border-radius: 6px; overflow: hidden;
+  background: linear-gradient(#fff, #fff8fb);
+}
+.plan-level summary {
+  display: flex; align-items: center; gap: 10px; padding: 8px 12px; cursor: pointer; list-style: none;
+  background: linear-gradient(#fffafc, #fdeef5);
+}
+.plan-level summary::-webkit-details-marker { display: none; }
+.plan-level summary::before { content: "▸"; color: var(--pink-400); transition: transform 0.15s; }
+.plan-level[open] summary::before { transform: rotate(90deg); }
+.plan-level summary:hover { background: linear-gradient(#f6fbff, #dcedfd); }
+.plan-level[open] summary { border-bottom: 1px solid var(--line); }
+.plan-name { font-weight: 700; }
+.plan-meta { margin-left: auto; font-size: 0.82rem; color: var(--ink-soft); white-space: nowrap; }
+.plan-table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+.plan-table th { text-align: left; padding: 6px 12px; font-weight: 600; color: var(--pink-500); background: var(--pink-50); border-bottom: 1px solid var(--line); }
+.plan-table td { padding: 5px 12px; vertical-align: top; border-top: 1px solid rgba(176, 116, 150, 0.14); }
+.plan-table tbody tr:nth-child(even) td { background: rgba(234, 245, 255, 0.5); }
+.plan-table .code { white-space: nowrap; font-family: var(--font-mono); font-size: 0.82rem; color: var(--blue-500); }
+.plan-table .num { text-align: right; white-space: nowrap; }
+.plan-table tfoot td { font-weight: 700; background: var(--yellow-100); border-top: 1px solid var(--line); }
 .about ul { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 5px; }
 .about li { padding-left: 20px; position: relative; line-height: 1.45; }
 .about li::before { content: "✿"; position: absolute; left: 0; color: var(--pink-400); }

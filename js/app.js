@@ -44,7 +44,7 @@
       else if (k.startsWith('on') && typeof v === 'function') node.addEventListener(k.slice(2).toLowerCase(), v);
       else node.setAttribute(k, v === true ? '' : v);
     }
-    for (const kid of kids.flat()) {
+    for (const kid of kids.flat(Infinity)) {
       if (kid == null || kid === false) continue;
       node.append(kid.nodeType ? kid : String(kid));
     }
@@ -761,12 +761,37 @@
               h('h3', { text: 'System' }),
               h('dl', { class: 'specs' }, a.specs.map(([k, v]) => [h('dt', { text: k }), h('dd', { text: v })])),
             ] : null,
+            studyPlanSection(SITE.studyPlan),
             (a.sections || []).map((s) => [
               h('h3', { text: s.title }),
               h('ul', null, (s.items || []).map((it) => h('li', { text: it }))),
             ]))));
       },
     });
+  }
+
+  /** "Study Plan": one collapsible row per level, each with a Code / Course / Credits table. */
+  function studyPlanSection(plan) {
+    if (!Array.isArray(plan) || !plan.length) return null;
+    return [
+      h('h3', { text: 'Study Plan' }),
+      h('div', { class: 'plan' }, plan.map((lvl) => {
+        const courses = lvl.courses || [];
+        const total = courses.reduce((sum, c) => sum + (Number(c.credits) || 0), 0);
+        const n = courses.length;
+        return h('details', { class: 'plan-level' },
+          h('summary', null,
+            h('span', { class: 'plan-name', text: lvl.level }),
+            h('span', { class: 'plan-meta', text: `${n} course${n === 1 ? '' : 's'} · ${total} credit${total === 1 ? '' : 's'}` })),
+          h('table', { class: 'plan-table' },
+            h('thead', null, h('tr', null,
+              h('th', { scope: 'col', text: 'Code' }), h('th', { scope: 'col', text: 'Course' }), h('th', { scope: 'col', class: 'num', text: 'Credits' }))),
+            h('tbody', null, courses.map((c) => h('tr', null,
+              h('td', { class: 'code', text: c.code || '—' }), h('td', { text: c.name }), h('td', { class: 'num', text: String(c.credits) })))),
+            h('tfoot', null, h('tr', null,
+              h('td', { colspan: '2', text: 'Total credits' }), h('td', { class: 'num', text: String(total) })))));
+      })),
+    ];
   }
 
   /* ------------------------------------------------------------------ */
