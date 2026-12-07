@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffcfe1">
+  <title>IT Major · Introduction Day</title>
+  <meta name="description" content="Explore student projects from the IT major: Computer Graphics, HCI and Cyber Security.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3CradialGradient id='a' cx='.4' cy='.3' r='.8'%3E%3Cstop offset='0' stop-color='%23ffe4ef'/%3E%3Cstop offset='.6' stop-color='%23f896bb'/%3E%3Cstop offset='1' stop-color='%237db9ee'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='12' cy='12' r='11.5' fill='url(%23a)'/%3E%3Cpath d='M12 4c.7 4.3 2.7 6.6 7.4 7.5-4.7.9-6.7 3.2-7.4 7.5-.7-4.3-2.7-6.6-7.4-7.5C9.3 10.6 11.3 8.3 12 4z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Shared SVG gradients used by every icon (see js/icons.js) -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="g-folder-back" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffdd80"/><stop offset="1" stop-color="#f3bf4c"/></linearGradient>
+      <linearGradient id="g-folder-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff5c9"/><stop offset=".5" stop-color="#ffe794"/><stop offset="1" stop-color="#ffd76c"/></linearGradient>
+      <linearGradient id="g-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdeef5"/></linearGradient>
+      <linearGradient id="g-pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd3e4"/><stop offset="1" stop-color="#f792bb"/></linearGradient>
+      <linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4f2ff"/><stop offset="1" stop-color="#93c6f5"/></linearGradient>
+      <linearGradient id="g-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f9ff" stop-opacity=".95"/><stop offset="1" stop-color="#a9d4fb" stop-opacity=".9"/></linearGradient>
+      <linearGradient id="g-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe1ff"/><stop offset="1" stop-color="#fff1f7"/></linearGradient>
+      <linearGradient id="g-proto" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6ecff"/><stop offset=".55" stop-color="#e7d4fb"/><stop offset="1" stop-color="#ffd3e4"/></linearGradient>
+      <linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a9d4fb"/><stop offset="1" stop-color="#ffb3cf"/></linearGradient>
+    </defs>
+  </svg>
+
+  <!-- Boot screen -->
+  <div id="boot" class="boot" role="status" aria-live="polite">
+    <div class="boot-inner">
+      <div class="boot-orb" id="boot-orb"></div>
+      <p class="boot-title">Starting <span id="boot-major">IT Major</span><span class="boot-dots" aria-hidden="true"></span></p>
+      <div class="boot-bar" aria-hidden="true"><div class="boot-fill" id="boot-fill"></div></div>
+      <p class="boot-sub" id="boot-sub">Majors Introduction Day</p>
+    </div>
+  </div>
+
+  <!-- Desktop -->
+  <main id="desktop" class="desktop" aria-label="Desktop">
+    <div class="wallpaper" aria-hidden="true">
+      <span class="ribbon r1"></span><span class="ribbon r2"></span><span class="ribbon r3"></span>
+      <span class="twinkle t1">✦</span><span class="twinkle t2">✧</span><span class="twinkle t3">✦</span>
+      <span class="twinkle t4">♡</span><span class="twinkle t5">✧</span>
+      <div class="brand">
+        <p class="brand-major" id="brand-major">IT Major</p>
+        <p class="brand-event" id="brand-event">Majors Introduction Day</p>
+      </div>
+    </div>
+    <ul id="desktop-icons" class="desktop-icons" aria-label="Desktop icons"></ul>
+    <div id="windows" class="windows"></div>
+  </main>
+
+  <!-- Start menu (filled by js/app.js) -->
+  <div id="start-menu" class="start-menu" role="dialog" aria-label="Start menu" hidden></div>
+
+  <!-- Taskbar -->
+  <footer id="taskbar" class="taskbar">
+    <button id="start-btn" class="start-orb" type="button" aria-label="Start" aria-haspopup="dialog" aria-expanded="false" aria-controls="start-menu"></button>
+    <nav id="task-buttons" class="task-buttons" aria-label="Open windows"></nav>
+    <div class="tray">
+      <button id="fullscreen-btn" class="tray-btn" type="button" aria-label="Full screen" title="Full screen"></button>
+      <button id="sound-btn" class="tray-btn" type="button" aria-pressed="false"></button>
+      <div class="clock" id="clock" role="timer" aria-live="off">
+        <span id="clock-time"></span>
+        <span id="clock-date"></span>
+      </div>
+      <button id="show-desktop" class="show-desktop" type="button" aria-label="Show desktop" title="Show desktop"></button>
+    </div>
+  </footer>
+
+  <!-- Shut down screen -->
+  <div id="shutdown" class="shutdown" hidden>
+    <div class="shutdown-busy">
+      <span class="spinner" aria-hidden="true"></span>
+      <p>Shutting down…</p>
+    </div>
+    <div class="shutdown-bye">
+      <p class="bye-title" id="bye-title">See you next semester!</p>
+      <p class="bye-sub" id="bye-sub"></p>
+      <button id="power-on" class="power-on" type="button"><span class="power-icon"></span> Turn on</button>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

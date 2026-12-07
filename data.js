@@ -1,0 +1,187 @@
+/* =====================================================================
+   IT MAJOR · INTRODUCTION DAY: ALL SITE CONTENT LIVES HERE
+   ---------------------------------------------------------------------
+   This is the only file you need to edit. See README.md for a guide.
+
+   Project fields:
+     title        Name shown under the file icon and in the viewer
+     students     A list of names: ["Name One", "Name Two"]
+     description  One or two short sentences
+     type         "video" | "pdf" | "image" | "link" | "figma"
+     url          video / pdf / image: a normal Google Drive share link, e.g.
+                    https://drive.google.com/file/d/1AbC...xyz/view?usp=sharing
+                  The file ID is extracted automatically.
+                  link / figma: any web address. Opens a small info window
+                  with a button that opens the address in a new tab.
+
+   Placeholder links (containing PASTE_FILE_ID_HERE) show a friendly
+   "coming soon" screen instead of a broken preview.
+   ===================================================================== */
+
+window.SITE_DATA = {
+  site: {
+    major: "IT Major",
+    event: "Majors Introduction Day",
+    university: "Your University",
+    /* The "Browse all files" desktop shortcut opens this Drive folder in a new tab. */
+    allFilesUrl: "https://drive.google.com/drive/folders/1Y1bIVf-B3lGJH5oxlCijG60cb5x_qS0Z",
+    shutdownTitle: "See you next semester!",
+    shutdownSubtitle: "Thanks for visiting the IT Major. Come say hi at our booth ✿",
+  },
+
+  /* Text shown in the Welcome.txt window that opens on start. */
+  welcome: `Welcome to the IT Major! ♡
+===========================
+
+Hi there, and welcome to Majors Introduction Day!
+
+This little desktop is a tour of projects that IT
+students built in their courses. Have a look around.
+
+HOW TO EXPLORE
+  • Double-click a folder to open a course.
+    (On a phone, just tap it once.)
+  • Open a file to watch, read or view a project.
+  • Drag a window by its title bar. Use the buttons
+    in its corner to minimize, maximize or close it.
+  • The round button in the bottom-left corner opens
+    the Start menu.
+
+COURSES ON THIS DESKTOP
+  📁 Computer Graphics
+  📁 HCI (Human Computer Interaction)
+  📁 Cyber Security
+
+Questions? Come and talk to us at the IT booth.
+
+— The IT students
+`,
+
+  /* "About the IT Major" window. */
+  about: {
+    tagline: "Build, design and protect the technology people use every day.",
+    intro:
+      "Information Technology combines programming, design, networks and security. " +
+      "You learn how systems work, how people use them, and how to keep them safe. " +
+      "Replace this paragraph with your department's own description.",
+    specs: [
+      ["Degree", "Bachelor of Information Technology"],
+      ["Duration", "4 years · 8 semesters"],
+      ["Processor", "Curiosity @ 4.0 GHz"],
+      ["Installed memory (RAM)", "Lots of coffee"],
+      ["System type", "Problem solver, 64-bit"],
+    ],
+    sections: [
+      {
+        title: "What you'll learn",
+        items: [
+          "Programming and software development",
+          "3D graphics, animation and visualization",
+          "Designing apps that people enjoy using",
+          "Networks, systems and cyber security",
+          "Databases and web development",
+        ],
+      },
+      {
+        title: "Where graduates work",
+        items: [
+          "Software and web developer",
+          "UX / UI designer",
+          "Security analyst",
+          "Network and systems administrator",
+          "Game and 3D artist",
+        ],
+      },
+      {
+        title: "Get in touch",
+        items: [
+          "Email: it-department@your-university.edu",
+          "Find us at the IT booth today!",
+        ],
+      },
+    ],
+  },
+
+  /* Course folders on the desktop. "emoji" is the badge on the folder.
+     Files come from the shared Drive folder (site.allFilesUrl above). */
+  courses: [
+    {
+      id: "computer-graphics",
+      name: "Computer Graphics",
+      emoji: "🎨",
+      description:
+        "How computers draw pictures: 2D and 3D modeling, lighting, rendering and animation, " +
+        "from the math behind a single pixel to full animated scenes.",
+      projects: [
+        {
+          title: "MARAYA",
+          students: [],
+          description: "",
+          type: "video",
+          url: "https://drive.google.com/file/d/14uM82qdKSrlRP0shQ1qnW8B9mFnGPmQQ/view",
+        },
+        {
+          title: "Video 1",
+          students: [],
+          description: "",
+          type: "video",
+          url: "https://drive.google.com/file/d/1jt-Ly9F2_7ReCAtJUMMkCH1AWQEU6CEu/view",
+        },
+      ],
+    },
+    {
+      id: "hci",
+      name: "HCI (Human Computer Interaction)",
+      emoji: "👆",
+      description:
+        "How people use technology and how to design it well: user research, sketching, " +
+        "prototyping and usability testing with real users.",
+      projects: [
+        {
+          title: "Thrive – Prototype",
+          students: [],
+          description: "An interactive prototype designed in Figma. Click through it yourself!",
+          type: "figma",
+          url: "https://www.figma.com/proto/GCaGiQ8VyXfVlF3AwVs6Xq/Thrive-%E2%80%93-Prototype?node-id=6-2&starting-point-node-id=6%3A2",
+        },
+      ],
+    },
+    {
+      id: "cyber-security",
+      name: "Cyber Security",
+      emoji: "🔒",
+      description:
+        "How attackers think and how to defend against them: cryptography, network security, " +
+        "secure coding and ethical hacking in safe lab environments.",
+      projects: [
+        {
+          title: "Attack Vector",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1S5WNxjFWM3tP2ZiJx6uf_epwP0NY4U1H/view",
+        },
+        {
+          title: "Group 5 Presentation",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1dXDYIFAMU_-MqSX7Kv8EdeJPSJPx-rQe/view",
+        },
+      ],
+    },
+  ],
+
+  /* The Recycle Bin easter egg. */
+  recycleBin: {
+    items: [
+      { name: "bugs.exe", message: "This file cannot be deleted. Bugs always come back. 🐛" },
+      { name: "all_nighter_before_deadline.log", message: "Log size: 14 hours. Coffee consumed: yes." },
+      { name: "final_FINAL_v7_really_final.docx", message: "Nobody knows which one is the real final version." },
+      { name: "console.log('here').js", message: "Professional debugging technique. Works every time." },
+      { name: "password123.txt", message: "The Cyber Security students deleted this one for your own good. 🔒" },
+    ],
+    emptyMessage: "Error: bugs cannot be permanently deleted. They will come back in your next project. 🐛",
+    restoreMessage: "All items restored. The bugs are back in your code. 🐛",
+  },
+};
