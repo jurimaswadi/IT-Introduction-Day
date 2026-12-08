@@ -136,6 +136,7 @@ COURSES ON THIS DESKTOP
   📁 HCI (Human Computer Interaction)
   📁 Cyber Security
   📁 Computer Organization and Architecture
+  📁 Senior Projects CPIT-499
 
 Questions? Come and talk to us at the IT booth.
 
@@ -283,6 +284,193 @@ Questions? Come and talk to us at the IT booth.
           description: "",
           type: "video",
           url: "https://drive.google.com/file/d/1iVxiHr8wxEx1bY4M7wgRVgPNPuMz569R/view",
+        },
+      ],
+    },
+    {
+      id: "senior-projects",
+      name: "Senior Projects CPIT-499",
+      emoji: "🎓",
+      description:
+        "Posters from this year's graduation projects. In their final year, each team designs " +
+        "and builds a complete IT system, then presents it to the department.",
+      /* Titles are the Drive file names without ".pdf"
+         (Drive folder "Spring2026 - CPIT499 Posters"). */
+      projects: [
+        {
+          title: "Dentek_poster - RANIA FUHEED ALMUTARI",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/10EkvN21ghvDr9GbsFeDCM-q49IF1FmKM/view",
+        },
+        {
+          title: "Fajj Poster - MASHAEL A ALGHAMDI",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/17C-48Vmb5HEFFBz2sWnBMaIsCJIgykJf/view",
+        },
+        {
+          title: "HackTrail Poster - Reoo Reoo",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1dBoq_VGS7aEJvSZyeiLWLTrXHjZ8Xjzp/view",
+        },
+        {
+          title: "HASM-Poster Tech hub.pdf - FTOON N ALSAFARI",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1Zs53raM9lEwE0kWU_gNuFn1ubi0oib7N/view",
+        },
+        {
+          title: "Irth Poster - Rana Alsaggaf",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1jjqK2bGkbwosEj8_O0-Z1tJWCtNkOeN6/view",
+        },
+        {
+          title: "Nameha Poster_G3 - Renas Asiri",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1P7L3VqyxFHeb__mh2IoRZYsjWVCLwHYc/view",
+        },
+        {
+          title: "Petrovision Poster (4) - Jehan Meqdad",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1gExtSQsanjPjQsOid2CLoz5kiPDX2m6g/view",
+        },
+        {
+          title: "PFHub57_Mueen_Poster (2) - ASEEL SALEM ALAMMARI",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1qxDC1cT-SIjzX8c-pu6IX8L6J2dQLmgF/view",
+        },
+        {
+          title: "PhoenixEyePoster-Group5 - HADEEL HAMZAH ALOMARI",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1MkTVxbnjEMokCjvnH-tvkHqODBNvMMpz/view",
+        },
+        {
+          title: "Poster - Noura Alm",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1qg6J4_ZrtcmZGNUm3dzxs8ffm1kziPqU/view",
+        },
+        {
+          title: "Poster - ربى",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/12IklIo9W5ri3frhUFt4b2V9jAXVxCao0/view",
+        },
+        {
+          title: "Poster - ود عبدالله",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1r54vWMhMCTD9pV-4SBeGzoMbBa6b22ml/view",
+        },
+        {
+          title: "Poster Tech-hub.pdf - Ghala Alshareef",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1vlt7YA3Mg3x-l-iN6jPmDsJzFaqUsRKW/view",
+        },
+        {
+          title: "Poster-CPIT499-Group23 - SARA ZAED ALHARTHI",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1ApQZ6Rqg25Mw9COyrcRSD6zza_wdLGMZ/view",
+        },
+        {
+          title: "Poster-G24 - Jinan Almidfa",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1z7JevBhxmUofYTb3eRAEz_dWqXJIG2gR/view",
+        },
+        {
+          title: "Poster_G15 - Haneen Aldosary",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/13BcEk-vRVuUBrMECMbMPd8800A2lIYT3/view",
+        },
+        {
+          title: "PosterA1newNewVesion - LENA S BAHWANY",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1Hhg7GbJcgszwM4GkcBkvUtlbm--5oT42/view",
+        },
+        {
+          title: "PRINTSource2-2-2-2 - Rahaf Lamphon",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1aFLhcF0jXwNz1Mo5Ci8HhBGWnCxpC6hA/view",
+        },
+        {
+          title: "Q-Poster A1 - HADEEL H ALWALADI",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1DgpLVszVtI61lSVKxtXuBfDr0VUcOU5W/view",
+        },
+        {
+          title: "RAFIQPoster - LAMA SULAIMAN ALJOHANI",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/18oLgMSeLoJQWX5UyO3eRMEUaIps-OdVu/view",
+        },
+        {
+          title: "RESAA_poster - Ola A",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1W8h0hBzfjTgvMhjWj6js2WY413-8XX1x/view",
+        },
+        {
+          title: "SADCOM POSTER - RAFAL YAHYA FAKEERA",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/129n3vnXiCkuKVypYNQxXpZczABxBBbG3/view",
+        },
+        {
+          title: "sumaa poster - Aseel Mas",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1u1ILDoMZezG-vL8xKuAkmMSdjLJslT69/view",
+        },
+        {
+          title: "Wameed poster - Raghad",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1KngvqqIArja_SoKnecLXf-0FI29ium6Y/view",
+        },
+        {
+          title: "بوستر لومن_20260512_214238_0000 - Shrooq Aq",
+          students: [],
+          description: "",
+          type: "pdf",
+          url: "https://drive.google.com/file/d/1chHlbr7rEtuRJVfQcvzXoM40-sUe6HA9/view",
         },
       ],
     },

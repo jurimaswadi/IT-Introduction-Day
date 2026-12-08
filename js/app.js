@@ -71,6 +71,15 @@
   const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 
   /**
+   * Text for a label that may wrap: course codes such as "CPIT-499" are kept on one line
+   * (browsers would otherwise break after the hyphen). The text itself is unchanged.
+   */
+  function wrapLabel(text) {
+    const parts = String(text).split(/(\b[A-Za-z]{2,}-\d+\b)/);
+    return parts.map((part, i) => (i % 2 ? h('span', { class: 'nobr', text: part }) : part)).filter((x) => x !== '');
+  }
+
+  /**
    * Make an element open on double-click (mouse) or a single tap (touch / pen),
    * select on single click, and open on Enter.
    */
@@ -539,7 +548,7 @@
       }
       const p = item.project;
       details.append(icon(item.svg), h('div', { class: 'details-text' },
-        h('strong', { text: p.title }),
+        h('strong', { text: p.title, dir: 'auto' }),
         h('span', { class: 'meta', text: [TYPE_LABEL[p.type] || 'File', studentsText(p)].filter(Boolean).join(' · ') }),
         h('div', { class: 'desc', text: p.description || '' })));
     }
@@ -565,7 +574,7 @@
       for (const it of shown) {
         const node = h('button', { class: 'file-item', type: 'button', role: 'listitem', title: it.name },
           it.course ? folderIcon(it.course) : icon(it.svg),
-          h('span', { class: 'name', text: it.name }),
+          h('span', { class: 'name', dir: 'auto' }, wrapLabel(it.name)),
           it.sub ? h('span', { class: 'sub', text: it.sub }) : null);
         bindOpen(node, it.open, () => select(it, node));
         grid.append(node);
@@ -589,7 +598,7 @@
       type: 'button',
       'aria-current': current ? 'page' : null,
       onclick: onClick,
-    }, iconNode, h('span', { text: label }));
+    }, iconNode, h('span', null, wrapLabel(label)));
   }
 
   /* ------------------------------------------------------------------ */
@@ -706,7 +715,7 @@
   function infoStrip(p, driveId) {
     return h('div', { class: 'viewer-info' },
       h('div', { class: 'text' },
-        h('strong', { text: p.title }),
+        h('strong', { text: p.title, dir: 'auto' }),
         studentsText(p) ? h('span', { class: 'by', text: studentsText(p) }) : null,
         p.description ? h('p', { class: 'desc', text: p.description }) : null),
       driveId ? h('a', { class: 'glossy-btn', href: Drive.view(driveId), target: '_blank', rel: 'noopener', html: ICONS.external() + '<span>Open in Google Drive</span>' }) : null);
@@ -905,7 +914,7 @@
     ];
     for (const e of entries.filter(Boolean)) {
       if (e.bin) Bin.iconNodes.add(e.node);
-      const btn = h('button', { class: 'desk-icon', type: 'button' }, e.node, h('span', { class: 'label', text: e.label }));
+      const btn = h('button', { class: 'desk-icon', type: 'button' }, e.node, h('span', { class: 'label' }, wrapLabel(e.label)));
       bindOpen(btn, () => { clearSelection(); e.open(); }, () => {
         clearSelection();
         btn.classList.add('selected');
@@ -928,7 +937,7 @@
     return h('li', null, h('button', {
       class: 'sm-item', type: 'button',
       onclick: () => { closeStart(); action(); },
-    }, iconNode, h('span', { class: 'txt' }, h('strong', { text: title }), sub ? h('small', { text: sub }) : null)));
+    }, iconNode, h('span', { class: 'txt' }, h('strong', { dir: 'auto' }, wrapLabel(title)), sub ? h('small', { text: sub }) : null)));
   }
 
   function buildStartMenu() {
